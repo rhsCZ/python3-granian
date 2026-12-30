@@ -6,8 +6,8 @@ export DH_VERBOSE=1
 
 DIST_DIR := $(CURDIR)/dist
 TOOLBIN_DIR := $(CURDIR)/debian/toolbin
-CARGO_BIN := /usr/bin/cargo-1.96
-RUSTC_BIN := /usr/bin/rustc-1.96
+CARGO_BIN := /usr/bin/cargo-1.99
+RUSTC_BIN := /usr/bin/rustc-1.99
 MATURIN_BIN := /usr/bin/maturin
 MATURIN_ARGS := --release --locked --offline --manifest-path Cargo.toml --interpreter python3 --out $(DIST_DIR)
 

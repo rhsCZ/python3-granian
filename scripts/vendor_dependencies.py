@@ -67,12 +67,12 @@ def resolve_cargo_binary() -> str:
     if preferred:
         return preferred
 
-    for candidate in ("cargo-1.96", "cargo"):
+    for candidate in ("cargo-1.99", "cargo"):
         path = shutil.which(candidate)
         if path:
             return path
 
-    raise FileNotFoundError("Neither cargo-1.96 nor cargo was found in PATH")
+    raise FileNotFoundError("Neither cargo-1.99 nor cargo was found in PATH")
 
 
 def patch_target_lexicon_riscv64a23(crate_dir: Path) -> None:

@@ -42,4 +42,4 @@ signed source package to a Launchpad PPA.
 
 1. Import the public GPG key into the Launchpad account that owns or can upload to the PPA.
 2. Ensure the PPA exposes the required build dependencies for each target series.
-3. Upload auxiliary toolchain packages such as `rustc-1.96` and `cargo-1.96` before uploading Granian.
+3. Upload auxiliary toolchain packages such as `rustc-1.99` and `cargo-1.99` before uploading Granian.
